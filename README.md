@@ -1,5 +1,14 @@
 # z-adversarial-review
 
+**Archived.** Moved to
+[zacgoodwin/zg-skills](https://github.com/zacgoodwin/zg-skills/tree/main/skills/z-adversarial-review),
+which combines this with [stack-ship](https://github.com/zacgoodwin/stack-ship)
+into one Agent Skills repo, each skill versioned and released independently.
+Install: `npx skills add zacgoodwin/zg-skills --skill z-adversarial-review`.
+Full commit history carried over via `git subtree`.
+
+---
+
 Blinded adversarial review for any GitHub pull request, as a Claude Code
 skill. One fresh reviewer agent that sees **only** the spec, the acceptance
 criteria, the diff, and a throwaway worktree — plus, on non-trivial diffs,
